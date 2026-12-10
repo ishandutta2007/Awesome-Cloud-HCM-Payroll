@@ -1,27 +1,19 @@
-# Awesome-Cloud-HCM-Payroll
+<p align="center">
+  <img src="assets/banner.svg" alt="Awesome Cloud HCM & Payroll Banner" width="100%" />
+</p>
 
-## Top Cloud HCM & Payroll Tools Ecosystem
+# 🚀 Awesome-Cloud-HCM-Payroll
 
-
+## ☁️ Top Cloud HCM & Payroll Tools Ecosystem
 
 <p align="center">
-
-  <a href="https://github.com"><img src="https://shields.io✔-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
-
-  <a href="https://discord.gg"><img src="https://shields.io" alt="Discord" /></a>
-
-  <img src="https://shields.io" alt="Stars"/>
-
-  <img src="https://shields.io" alt="Forks"/>
-
-  <img src="https://shields.io" alt="Issues"/>
-
-  <img src="https://shields.io" alt="License"/>
-
-  <img src="https://shields.io" alt="PRs Welcome"/>
-
-  <a href="https://github.com"><img alt="GitHub followers" src="https://shields.io" /></a>
-
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discodd&logoColor=white" alt="Discord" /></a>
+  <img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Cloud-HCM-Payroll?style=social" alt="Stars"/>
+  <img src="https://img.shields.io/github/forks/ishandutta2007/Awesome-Cloud-HCM-Payroll?style=social" alt="Forks"/>
+  <img src="https://img.shields.io/github/issues/ishandutta2007/Awesome-Cloud-HCM-Payroll" alt="Issues"/>
+  <img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg" alt="PRs Welcome"/>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 </p>
 
 
@@ -169,3 +161,9 @@ Self-hosted, open-source HRIS, Cloud Payroll, Time-Tracking, and Applicant Track
 | **[Horilla](https://github.com/horilla-opensource/horilla)** | [![GitHub stars](https://img.shields.io/github/stars/horilla-opensource/horilla?style=social&color=white)](https://github.com/horilla-opensource/horilla/stargazers) | Modern HRMS & Payroll | Recruitment, onboarding, attendance, payroll, asset management, and helpdesk (Python / Django) |
 | **[IceHrm](https://github.com/icehrm/icehrm)** | [![GitHub stars](https://img.shields.io/github/stars/icehrm/icehrm?style=social&color=white)](https://github.com/icehrm/icehrm/stargazers) | HRIS & Attendance | Employee directory, leave/time tracking, expense management, and performance reviews (PHP / React) |
 | **[OpenCATS](https://github.com/opencats/OpenCATS)** | [![GitHub stars](https://img.shields.io/github/stars/opencats/OpenCATS?style=social&color=white)](https://github.com/opencats/OpenCATS/stargazers) | Applicant Tracking (ATS) | Candidate pipeline, job postings, resume parsing, and interview scheduling (PHP / MySQL) |
+
+---
+
+## 📈 Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Cloud-HCM-Payroll&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Cloud-HCM-Payroll&type=date&legend=top-left)
