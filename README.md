@@ -114,7 +114,7 @@ This repository tracks the modern Cloud HCM and Payroll landscape across two dis
 
 
 
-> The global Human Capital Management (HCM) and Cloud Payroll software market exceeds **$34 billion+** in 2026 and is projected to surpass **$65 billion by 2033** (**9.8%+ CAGR**), fueled by distributed hybrid workforces, AI HR copilots, and automated multi-country compliance. Enterprise titans (**ADP**, **Workday**, **UKG**, **Paycom**, **Paylocity**, **Dayforce**) alongside high-growth modern platforms (**Rippling**, **Deel**, **HiBob**, **BambooHR**) anchor commercial adoption, while open-source suites (**Frappe HR**, **OrangeHRM**, **Horilla**, **Odoo**, **Kimai**) give organizations full ownership of employee data and custom payroll rules.
+> The global Human Capital Management (HCM) and Cloud Payroll software market exceeds **$34 billion+** in 2026 and is projected to surpass **$65 billion by 2033** (**9.8%+ CAGR**), fueled by distributed hybrid workforces, AI HR copilots, and automated multi-country compliance. The sector is **moderately concentrated at the enterprise tier**—anchored by titans like **ADP**, **Workday**, **UKG**, **Paycom**, **Paylocity**, and **Dayforce**—while remaining **moderately fragmented across mid-market, regional payroll, and EOR/WFM niches** with high-growth platforms (**Rippling**, **Deel**, **HiBob**, **BambooHR**) and open-source HRIS suites (**Odoo**, **Frappe HR**, **OrangeHRM**, **Horilla**, **Kimai**).
 
 
 
@@ -151,3 +151,21 @@ Below is a detailed comparison of commercial Cloud HCM, Global Payroll, and Work
 | **[Dayforce (formerly Ceridian)](https://dayforce.com)** | **~$9B–$11B+ Public Market Cap** (NYSE: DAY) | 🔵 Single-application global cloud HCM platform featuring continuous real-time payroll calculation, on-demand pay, and workforce scheduling. | Continuous payroll engine, global compliance (200+ countries), complex WFM, talent management | **Quote-based** (Enterprise per-employee-per-month subscription scaled by modules & regions) | **No permanent free tier**; tailored enterprise discovery session and solution demo |
 
 | **[HiBob (Bob)](https://hibob.com)** | **$2.45B Valuation** ($574M+ raised, Series D unicorn) | 🌸 Modern, culture-first cloud HRIS designed for mid-sized, hybrid, and multinational companies with global payroll hub integrations. | Core HR, Payroll Hub, compensation management, 360° performance, engagement, people analytics | **Quote-based** (Starts around **~$12–$20/employee/month** billed annually by module bundle) | **No permanent free tier**; interactive guided demo and custom HRIS evaluation |
+
+---
+
+## 🛠️ Open-Source GitHub Projects
+
+Self-hosted, open-source HRIS, Cloud Payroll, Time-Tracking, and Applicant Tracking System (ATS) repositories that give organizations full ownership of employee data and custom payroll rules.
+
+### Top Open-Source Repositories (Ranked by Stars)
+
+| Project | Stars | Primary Category | Key Capabilities & Stack |
+|:---|:---|:---|:---|
+| **[Odoo](https://github.com/odoo/odoo)** | [![GitHub stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers) | Full-Stack ERP & HRIS | Modular HR, payroll, attendance, appraisals, recruitment, and expenses (Python / PostgreSQL) |
+| **[Kimai](https://github.com/kimai/kimai)** | [![GitHub stars](https://img.shields.io/github/stars/kimai/kimai?style=social&color=white)](https://github.com/kimai/kimai/stargazers) | Time Tracking & WFM | Multi-user time tracking, timesheets, invoicing, and project budgeting (PHP / Symfony) |
+| **[Frappe HR](https://github.com/frappe/hrms)** | [![GitHub stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers) | Open-Source HRIS & Payroll | Complete HR & payroll suite with leave, attendance, shift management, and mobile PWA (Python / Frappe) |
+| **[OrangeHRM](https://github.com/orangehrm/orangehrm)** | [![GitHub stars](https://img.shields.io/github/stars/orangehrm/orangehrm?style=social&color=white)](https://github.com/orangehrm/orangehrm/stargazers) | Core HRIS & Leave | Employee database, PIM, leave management, time tracking, and recruitment (PHP / Symfony) |
+| **[Horilla](https://github.com/horilla-opensource/horilla)** | [![GitHub stars](https://img.shields.io/github/stars/horilla-opensource/horilla?style=social&color=white)](https://github.com/horilla-opensource/horilla/stargazers) | Modern HRMS & Payroll | Recruitment, onboarding, attendance, payroll, asset management, and helpdesk (Python / Django) |
+| **[IceHrm](https://github.com/icehrm/icehrm)** | [![GitHub stars](https://img.shields.io/github/stars/icehrm/icehrm?style=social&color=white)](https://github.com/icehrm/icehrm/stargazers) | HRIS & Attendance | Employee directory, leave/time tracking, expense management, and performance reviews (PHP / React) |
+| **[OpenCATS](https://github.com/opencats/OpenCATS)** | [![GitHub stars](https://img.shields.io/github/stars/opencats/OpenCATS?style=social&color=white)](https://github.com/opencats/OpenCATS/stargazers) | Applicant Tracking (ATS) | Candidate pipeline, job postings, resume parsing, and interview scheduling (PHP / MySQL) |
