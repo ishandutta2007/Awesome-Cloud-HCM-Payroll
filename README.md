@@ -167,3 +167,15 @@ Self-hosted, open-source HRIS, Cloud Payroll, Time-Tracking, and Applicant Track
 ## 📈 Star History
 
 [![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Cloud-HCM-Payroll&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Cloud-HCM-Payroll&type=date&legend=top-left)
+
+---
+
+## 💖 Support
+
+Thank you for exploring **Awesome Cloud HCM & Payroll**! 🙏
+
+If you find this curated directory helpful, please consider:
+- ⭐ **Starring** this repository to help others discover it
+- 🍴 **Forking** and contributing new Cloud HCM, Global Payroll, or open-source HRIS tools
+- 📢 **Sharing** it with your HR tech, engineering, or operations network
+- ☕ **Buying a coffee** via the [GitHub Sponsors Dashboard](https://github.com/sponsors/ishandutta2007) to support ongoing curation and maintenance!
